@@ -2,8 +2,6 @@
 
 **Open source tools for graphic, type and editorial design, conceived and designed by Antonio Iaconesso.**
 
-![iaco — tools](media/cover.png)
-
 **EN** iaco — tools is a collection of small, focused tools born inside a printing house and its museum of typography in Calabria, Italy. They deal with the everyday questions of a designer who works close to print: how thick will this book be, how will this cover look on a shelf, what happens to a letter when chance and ink get into it. Every tool is a single HTML file that runs offline in the browser, with no installation, no account and no server.
 
 **IT** iaco — tools è una raccolta di strumenti piccoli e mirati, nati dentro una tipografia e il suo museo della stampa in Calabria. Rispondono alle domande quotidiane di chi progetta vicino alla stampa: quanto sarà spesso questo libro, come starà questa copertina su uno scaffale, cosa succede a una lettera quando ci entrano il caso e l'inchiostro. Ogni tool è un solo file HTML che funziona offline nel browser, senza installazione, senza account e senza server.
@@ -16,10 +14,7 @@
 
 | Tool | What it does | Online |
 |---|---|---|
-| [**iaco — proof**](iaco-proof/) | Flatplan and mockup for publications from 4 to 256 pages: paper, spine, signatures, binding, commented proofs. | [Open](https://antonioiaconesso.github.io/iaco-tools/iaco-proof/) |
-| [**iaco — radical bleed**](iaco-radical-bleed/) | 3D preview of print-ready book covers: spine, cover spread with bleed and folds, flaps, dust jacket, shelf mockups. | [Open](https://antonioiaconesso.github.io/iaco-tools/iaco-radical-bleed/) |
 | [**iaco — randotype**](iaco-randotype/) | Generative type design: a modular alphabet, social posters, seeded Math.random, 12 simulated printing techniques, OTF export. | [Open](https://antonioiaconesso.github.io/iaco-tools/iaco-randotype/) |
-| [**iaco — identity preview**](iaco-identity-preview/) | Checks how a layered SVG layout adapts to formats from 9:16 to 16:9 or custom sizes. | [Open](https://antonioiaconesso.github.io/iaco-tools/iaco-identity-preview/) |
 
 Each folder contains the tool (`index.html`), its README in English and Italian, a screenshot and the list of third-party components.
 
