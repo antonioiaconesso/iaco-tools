@@ -15,9 +15,6 @@ iaco — tools è una raccolta di strumenti piccoli e mirati, nati dentro una ti
 | Tool | Cosa fa | Online |
 |---|---|---|
 | [**iaco — proof**](iaco-proof/) | Timone e mockup per pubblicazioni da 4 a 256 pagine: carta, dorso, segnature, rilegatura, bozze commentate. | [Apri](https://antonioiaconesso.github.io/iaco-tools/iaco-proof/) |
-| [**iaco — radical bleed**](iaco-radical-bleed/) | Anteprima 3D delle copertine di stampa: dorso, stesa con abbondanze e cordonature, alette, sovraccoperta, scaffale. | [Apri](https://antonioiaconesso.github.io/iaco-tools/iaco-radical-bleed/) |
-| [**iaco — randotype**](iaco-randotype/) | Type design generativo: alfabeto modulare, poster social, Math.random con seed, 12 tecniche di stampa simulate, export OTF. | [Apri](https://antonioiaconesso.github.io/iaco-tools/iaco-randotype/) |
-| [**iaco — identity preview**](iaco-identity-preview/) | Verifica come un layout SVG a livelli si adatta a formati da 9:16 a 16:9 o a misura. | [Apri](https://antonioiaconesso.github.io/iaco-tools/iaco-identity-preview/) |
 
 Ogni cartella contiene il tool (`index.html`), il README in inglese e in italiano, uno screenshot e l'elenco dei componenti di terze parti.
 
