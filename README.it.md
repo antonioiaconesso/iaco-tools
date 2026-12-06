@@ -14,6 +14,7 @@ iaco — tools è una raccolta di strumenti piccoli e mirati, nati dentro una ti
 
 | Tool | Cosa fa | Online |
 |---|---|---|
+| [**iaco — proof**](iaco-proof/) | Timone e mockup per pubblicazioni da 4 a 256 pagine: carta, dorso, segnature, rilegatura, bozze riordinabili e commentate. | [Apri](https://antonioiaconesso.github.io/iaco-tools/iaco-proof/) |
 | [**iaco — randotype**](iaco-randotype/) | Type design generativo: alfabeto modulare, poster social, Math.random con seed, 12 tecniche di stampa simulate, export OTF. | [Apri](https://antonioiaconesso.github.io/iaco-tools/iaco-randotype/) |
 
 Ogni cartella contiene il tool (`index.html`), il README in inglese e in italiano, uno screenshot e l'elenco dei componenti di terze parti.
