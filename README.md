@@ -16,6 +16,7 @@
 |---|---|---|
 | [**iaco — proof**](iaco-proof/) | Flatplan and mockup for publications from 4 to 256 pages: paper, spine, signatures, binding, reorderable and commented proofs. | [Open](https://antonioiaconesso.github.io/iaco-tools/iaco-proof/) |
 | [**iaco — randotype**](iaco-randotype/) | Generative type design: a modular alphabet, social posters, seeded Math.random, 12 simulated printing techniques, OTF export. | [Open](https://antonioiaconesso.github.io/iaco-tools/iaco-randotype/) |
+| [**iaco — identity preview**](iaco-identity-preview/) | Checks how a layered SVG layout adapts to formats from 9:16 to 16:9 or custom sizes. | [Open](https://antonioiaconesso.github.io/iaco-tools/iaco-identity-preview/) |
 
 Each folder contains the tool (`index.html`), its README in English and Italian, a screenshot and the list of third-party components.
 
