@@ -84,8 +84,6 @@ Sono simulazioni fatte da un progettista per i progettisti: fedeli alla logica d
 
 Antonio Iaconesso è graphic designer e identity systems designer in Calabria. randotype fa parte di *iaco*, una famiglia di tool che progetta per il proprio lavoro di identità visiva, type design ed editoria.
 
-Il punto di partenza è stato lo slicing a griglia del tool online Slicer Studio, ripensato qui intorno alla tipografia e alla stampa.
-
 I componenti di terze parti sono elencati in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ## Licenza

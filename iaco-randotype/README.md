@@ -86,8 +86,6 @@ These are simulations made by a designer for designers. They are faithful to the
 
 Antonio Iaconesso is a graphic designer and identity systems designer based in Calabria, Italy. randotype is part of *iaco*, a family of tools he designs for his own work in visual identity, type and editorial design.
 
-The starting point was the grid slicing of the online tool Slicer Studio, reworked here around typography and print.
-
 Third-party components are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ## License
