@@ -18,7 +18,7 @@ iaco — tools è una raccolta di strumenti piccoli e mirati, nati dentro una ti
 | [**iaco — radical bleed**](iaco-radical-bleed/) | Anteprima 3D delle copertine di stampa: dorso, stesa esterna e interna con quote e cordonature, alette, sovraccoperta, scaffale. | [Apri](https://antonioiaconesso.github.io/iaco-tools/iaco-radical-bleed/) |
 | [**iaco — randotype**](iaco-randotype/) | Type design generativo: alfabeto modulare, poster social, Math.random con seed, 12 tecniche di stampa simulate, export OTF. | [Apri](https://antonioiaconesso.github.io/iaco-tools/iaco-randotype/) |
 | [**iaco — identity preview**](iaco-identity-preview/) | Verifica come un layout SVG a livelli si adatta a formati da 9:16 a 16:9 o a misura. | [Apri](https://antonioiaconesso.github.io/iaco-tools/iaco-identity-preview/) |
-| [**iaco — text-hool**](iaco-text-hool/) | Texture generative e composizioni animate: i tuoi glifi su griglie mosse dal noise, foto divise in fasce di tono, inchiostri riso, video in loop. Beta. | [Apri](https://antonioiaconesso.github.io/iaco-tools/iaco-text-hool/) |
+| [**iaco — text-hool**](iaco-text-hool/) | Texture generative e composizioni animate: i tuoi glifi su griglie mosse dal noise, foto divise in fasce di tono, inchiostri riso, video in loop, dati da file CSV ed Excel. Beta. | [Apri](https://antonioiaconesso.github.io/iaco-tools/iaco-text-hool/) |
 
 Ogni cartella contiene il tool (`index.html`), il README in inglese e in italiano, uno screenshot e l'elenco dei componenti di terze parti.
 
@@ -26,7 +26,7 @@ Ogni cartella contiene il tool (`index.html`), il README in inglese e in italian
 
 1. **Online.** Clicca *Apri* nella tabella qui sopra (GitHub Pages).
 2. **Offline.** Scarica il repository (*Code → Download ZIP*), apri la cartella di un tool e fai doppio clic su `index.html`. Basta un Chrome, Safari, Edge o Firefox recente.
-3. **Il tuo lavoro resta tuo.** I progetti si esportano in JSON; quasi tutti i tool li salvano anche nel browser. Non viene inviato nulla, tranne dove il tool lo dice (alcune funzioni PDF caricano la libreria da una CDN al primo uso).
+3. **Il tuo lavoro resta tuo.** I progetti si esportano in JSON; quasi tutti i tool li salvano anche nel browser. Non viene inviato nulla.
 
 ## Principi comuni
 
