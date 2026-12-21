@@ -52,7 +52,8 @@ Values are indicative: always confirm the spine with your printer. Names and dat
 - One self-contained HTML file in vanilla JavaScript. Projects are saved in the browser.
 - Spine and creep are calculated from page count and paper caliper; values are indicative and must be checked with the printer.
 - The page order of the proofs is saved with the project and comes back when you reload the same PDF.
-- PDF features load jsPDF, pdf.js and pdf-lib from cdnjs the first time you use them: they need an internet connection.
+- **Fully offline.** Since version 3.3 loading and exporting PDFs also work without a connection: pdf.js, jsPDF and pdf-lib are embedded in the file.
+- **Files from others.** Since version 3.3 PDFs are read with an up-to-date library that does not execute code, and only the data the tool knows is kept from JSON projects.
 
 ## Credits
 

@@ -1,6 +1,6 @@
 # Third-party notices
 
-`index.html` embeds or loads the following components. Each keeps its own license.
+`index.html` embeds the following components. Each keeps its own license.
 
 ## Web Awesome 3.15.0 (design tokens and theme)
 Interface tokens and theme.
@@ -17,18 +17,18 @@ MP4 video export, embedded.
 Copyright (c) Vanilagy.
 License: MIT — https://github.com/Vanilagy/mp4-muxer
 
-## jsPDF 2.5.1
-PDF export. Loaded from cdnjs only when you export a PDF.
-Copyright (c) James Hall and contributors.
+## jsPDF 4.2.1
+PDF export, embedded.
+Copyright (c) James Hall, yWorks GmbH and contributors.
 License: MIT — https://github.com/parallax/jsPDF
 
-## pdf.js 3.11.174
-Reading PDF files. Loaded from cdnjs only when you load a PDF.
+## pdf.js 4.10.38
+Reading PDF files, embedded (minified and bundled as a classic script).
 Copyright Mozilla Foundation and contributors.
-License: Apache License 2.0 — https://github.com/mozilla/pdf.js
+License: Apache License 2.0 — https://github.com/mozilla/pdf.js · https://www.apache.org/licenses/LICENSE-2.0
 
 ## pdf-lib 1.17.1
-Writing comments into proof PDFs and saving them in the flatplan order. Loaded from cdnjs only when needed.
+Writing comments into proof PDFs and saving them in the flatplan order, embedded.
 Copyright (c) 2019 Andrew Dillon.
 License: MIT — https://github.com/Hopding/pdf-lib
 

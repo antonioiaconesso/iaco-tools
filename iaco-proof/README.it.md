@@ -50,7 +50,8 @@ I valori sono indicativi: conferma sempre il dorso con la tipografia. Nome e dat
 - Un solo file HTML autonomo in JavaScript, senza framework. I progetti si salvano nel browser.
 - Dorso e scorrimento si calcolano da foliazione e spessore della carta: valori indicativi, da verificare sempre con lo stampatore.
 - L’ordine delle pagine delle bozze si salva nel progetto e torna quando ricarichi lo stesso PDF.
-- Le funzioni PDF caricano jsPDF, pdf.js e pdf-lib da cdnjs al primo uso: serve la connessione.
+- **Tutto offline.** Dalla versione 3.3 anche lettura ed export dei PDF funzionano senza connessione: pdf.js, jsPDF e pdf-lib sono dentro il file.
+- **File ricevuti da altri.** Dalla versione 3.3 i PDF si leggono con una libreria aggiornata, senza esecuzione di codice, e dei progetti JSON si tengono solo i dati che il tool conosce.
 
 ## Credits
 
