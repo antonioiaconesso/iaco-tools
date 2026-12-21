@@ -21,13 +21,14 @@ Una copertina si progetta in piano e vive in tre dimensioni. La larghezza del do
 | **Rilegatura** | Brossura con o senza alette, cartonato, punto metallico, bodoniana; blocco fresato o cucito. |
 | **Dorso** | Calcolato da pagine e spessore della carta, con tipi di carta generici o con la tua *Carta personalizzata* (nome, grammatura, micron, finitura e tinta). |
 | **Stesa** | Stesa esterna e, se caricata, interna, al rifilo: cordonature, cerniere e unghie del cartonato; cordonatura di cortesia nelle brossure; legenda e margini. |
-| **Extra** | Sovraccoperta con file e alette proprie, fascetta. |
+| **Extra** | Sovraccoperta con file, carta e alette proprie, fascetta. Codice a barre vero nel segnaposto, se l'ISBN è valido. |
+| **Verifica** | Avvisi su dorso, pagine, alette, risoluzione, ISBN e carte, con il conteggio sempre visibile accanto al dorso. |
 | **Scene** | Libro singolo, sul tavolo, a scaffale fino a 10 copie o tra libri casuali. |
 | **Export** | Mockup PNG, tavola viste, copertina stesa in PDF o SVG con elementi a scelta (grafica, quote, rifilo, cordonature, margini, crocini, legenda), scheda tecnica, video MP4, progetto JSON. |
 
 ## Guida rapida
 
-1. Apri `index.html` in un browser recente.
+1. Apri `index.html` in un browser recente. Il tasto *EN / IT* cambia la lingua dell'interfaccia.
 2. In *Nuovo progetto editoriale* imposta titolo, rilegatura, formato, pagine e carte.
 3. Carica la grafica di copertina al rifilo. Un PDF di due pagine riempie da solo esterno e interno.
 4. Ruota il libro in 3D e cambia scena.
@@ -48,7 +49,11 @@ I valori sono indicativi: conferma sempre il dorso con la tipografia. Nome e dat
 - **Al rifilo.** Dalla versione 3.2 il tool lavora sempre al rifilo, senza abbondanze: quelle per la stampa vanno preparate nel file esecutivo.
 - **Scheda tecnica.** Dalla versione 3.1 si stampa in una sola pagina A4.
 - I valori del dorso sono indicativi e vanno verificati con lo stampatore.
-- Export e lettura dei PDF usano jsPDF e pdf.js da cdnjs: al primo uso serve la connessione.
+- **Tutto offline.** Dalla versione 3.4 anche lettura ed export dei PDF funzionano senza connessione: pdf.js e jsPDF sono dentro il file.
+- **File ricevuti da altri.** Dalla versione 3.4 i PDF si leggono con una libreria aggiornata, senza esecuzione di codice, e dei progetti JSON si tengono solo i dati che il tool conosce.
+- **Italiano e inglese.** Dalla versione 3.4 interfaccia, scheda tecnica ed export sono nelle due lingue.
+- **Tastiera.** Tutte le scelte si fanno anche con Tab, frecce e Invio.
+- La stesa in PDF o SVG contiene un'immagine RGB della grafica: serve per controllo e preventivo, non come esecutivo di stampa.
 
 ## Credits
 

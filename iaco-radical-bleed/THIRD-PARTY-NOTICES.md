@@ -1,6 +1,6 @@
 # Third-party notices
 
-`index.html` embeds or loads the following components. Each keeps its own license.
+`index.html` embeds the following components. Each keeps its own license.
 
 ## Web Awesome 3.15.0 (design tokens and theme)
 Interface tokens and theme.
@@ -22,17 +22,17 @@ MP4 video export, embedded.
 Copyright (c) Vanilagy.
 License: MIT — https://github.com/Vanilagy/mp4-muxer
 
-## jsPDF 2.5.1
-PDF export. Loaded from cdnjs only when you export a PDF.
-Copyright (c) James Hall and contributors.
+## jsPDF 4.2.1
+PDF export, embedded.
+Copyright (c) James Hall, yWorks GmbH and contributors.
 License: MIT — https://github.com/parallax/jsPDF
 
-## pdf.js 3.11.174
-Reading PDF files. Loaded from cdnjs only when you load a PDF.
+## pdf.js 4.10.38
+Reading PDF files, embedded (minified and bundled as a classic script).
 Copyright Mozilla Foundation and contributors.
-License: Apache License 2.0 — https://github.com/mozilla/pdf.js
+License: Apache License 2.0 — https://github.com/mozilla/pdf.js · https://www.apache.org/licenses/LICENSE-2.0
 
 ---
 
-The Every component keeps its own license (MIT, Apache 2.0, SIL OFL 1.1). All of them are compatible with the GNU GPL v3, the license of the tool code ([LICENSE](LICENSE)). MIT license text: https://opensource.org/license/mit
+Every component keeps its own license (MIT, Apache 2.0, SIL OFL 1.1). All of them are compatible with the GNU GPL v3, the license of the tool code ([LICENSE](LICENSE)). MIT license text: https://opensource.org/license/mit
 The SIL Open Font License 1.1 allows the fonts to be embedded and redistributed with software; they may not be sold on their own.
