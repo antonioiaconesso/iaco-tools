@@ -4,7 +4,7 @@
 
 ![iaco — text-hool](media/screenshot.png)
 
-iaco — text-hool è un tool open source per texture generative e composizioni animate. Ogni livello è una griglia di glifi: un campo di noise decide quali celle si accendono, quale glifo usano, come ruota e quanto è grande. Carichi i tuoi SVG o font, oppure dividi una foto in fasce di tono, ed esporti PNG, video in loop o HTML animato.
+iaco — text-hool è un tool open source per texture generative e composizioni animate. Ogni livello è una griglia di glifi: un campo di noise decide quali celle si accendono, quale glifo usano, come ruota e quanto è grande. Carichi i tuoi SVG o font, dividi una foto in fasce di tono, oppure carichi un file CSV o Excel e lasci che le sue colonne guidino i segni. Esporti PNG, video in loop o HTML animato.
 
 [Read in English →](README.md)
 
@@ -25,6 +25,7 @@ Spesso la texture è l'ultima cosa che si aggiunge a un progetto: si prende da u
 | **Chi sceglie il glifo** | Il noise, il caso (con un peso per ogni glifo), una sequenza per righe, colonne o diagonali, oppure un glifo solo. |
 | **Campo** | Casuale, noise morbido, frattale, serpenti, macchie connesse, deriva, gradiente o immagine, con velocità, scala, soglia e regione. |
 | **Immagine** | Dividi una foto in fasce di tono con 1–6 soglie, a mano sul grafico dei toni o in automatico. Ogni fascia è un livello con segno, colore e movimento propri. Luminosità, contrasto, sfocatura, dettaglio, dithering, disturbo in loop. |
+| **Dati** | Carichi un file CSV o Excel e lo usi come campo. Lo leggi per righe, come mappa (una tabella di numeri) o come punti sulle coordinate; colleghi le colonne ad accensione, corpo, rotazione, colore e glifo; fai scorrere la serie, cambiare colonna nel tempo, ondeggiare o muovere un parametro. Ci sono due esempi sui comuni della Calabria, con legenda a schermo e negli export. |
 | **Movimento** | Il campo si muove, i glifi ruotano, cambiano scala e si scambiano. Il loop si chiude sempre esatto. I livelli possono reagire al mouse. |
 | **Colore** | Sei colori condivisi da tutto il sistema, 24 inchiostri riso, sovrastampa tra i livelli. |
 | **Tavola** | Formati social, quadrato, orizzontali, A4, A3, 50 × 70 cm in proporzione, o misure libere. |
@@ -37,8 +38,9 @@ Spesso la texture è l'ultima cosa che si aggiunge a un progetto: si prende da u
 3. In *Livelli* scegli la forma e *Chi sceglie*, poi lavora su *Noise*, *Soglia*, *Corpo* e sul movimento nella cella.
 4. In *Immagine* carica una foto e sposta le soglie sul grafico dei toni. Per un bianco e nero netto prova una soglia, corpo 6 e dithering al 100 %.
 5. In *Colori* cambia la palette o scegli gli inchiostri riso. Metti i livelli in *Sovrastampa* per vederli mescolarsi.
-6. *Nuovo sistema* estrae tutto di nuovo. Se c'è una foto, la foto resta.
-7. *Scarica* esporta PNG, video o HTML. *Progetto → Esporta JSON* salva il progetto: il tool non lo salva da solo.
+6. In *Dati* carica un file o apri un esempio, poi scegli come leggerlo e quale colonna guida ogni parametro.
+7. *Nuovo sistema* estrae tutto di nuovo. Se c'è una foto, la foto resta.
+8. *Scarica* esporta PNG, video o HTML. *Progetto → Esporta JSON* salva il progetto: il tool non lo salva da solo.
 
 ## Come funziona
 
@@ -48,16 +50,22 @@ Spesso la texture è l'ultima cosa che si aggiunge a un progetto: si prende da u
 - I valori del noise sono riportati a una distribuzione uniforme: in un campo di noise la soglia corrisponde quasi alla quota reale di celle vuote.
 - La foto viene mediata cella per cella con somme cumulate, così le soglie restano in tempo reale mentre le trascini.
 - I fotogrammi del video sono calcolati uno alla volta con WebCodecs, non registrati dallo schermo: il risultato è fluido anche quando l'anteprima non lo è.
-- I credits sono scritti nei metadati dei file PNG, MP4, HTML e JSON.
+- I file di dati sono letti nel browser: separatore, virgola decimale e intestazioni vengono riconosciuti; gli .xlsx sono decompressi con DecompressionStream. Niente viene caricato in rete.
+- I credits, e il nome e la fonte del file di dati, sono scritti nei metadati dei file PNG, MP4, HTML e JSON.
 
 ## Limiti da conoscere
 
-- La versione 0.6 è una beta. È stata provata in Chromium; le segnalazioni da Safari e Firefox sono benvenute.
+- La versione 0.7 è una beta.
+- I file di dati arrivano a 50.000 righe e 60 colonne; di un Excel si legge solo il primo foglio. È stata provata in Chromium; le segnalazioni da Safari e Firefox sono benvenute.
 - L'export video richiede un browser con WebCodecs. Dove manca l'H.264, l'MP4 usa il VP9, che alcuni lettori non aprono.
 - Negli SVG il testo va convertito in tracciati. Sfumature, maschere e tracciati di ritaglio vengono ignorati.
 - Le foto vengono ridotte a 1200 px sul lato lungo.
 - I colori riso a schermo sono solo indicativi.
 - Corpi molto piccoli con molti livelli possono rallentare l'anteprima.
+
+## Dati d'esempio
+
+I due esempi (*Comuni della Calabria*, *Calabria in griglia*) usano la popolazione residente 2018–2021 di ISTAT e, per ogni comune, un punto interno al territorio calcolato dai confini amministrativi ISTAT (tramite [geojson-italy](https://github.com/mlocati/geojson-italy)). ISTAT li rilascia con licenza Creative Commons Attribuzione. Dettagli in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ## Credits
 
